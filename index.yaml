@@ -3347,6 +3347,34 @@ entries:
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
+            description: Update application to 5.0.10
+    apiVersion: v2
+    appVersion: 5.0.10
+    created: "2026-12-08T21:03:20.355400372Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Node-RED is low-code programming for event-driven applications
+    digest: 505ec88b5103e230e813a99e51e36ad3cc8b8f8b1a2fac74e1c907b7c24b323b
+    home: https://github.com/k8s-at-home/charts/tree/master/charts/stable/node-red
+    icon: https://nodered.org/about/resources/media/node-red-icon-2.png
+    keywords:
+    - node-red
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: node-red
+    sources:
+    - https://github.com/node-red/node-red-docker
+    - https://github.com/egeback/charts/tree/master/charts/node-red
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/node-red-2.0.16/node-red-2.0.16.tgz
+    version: 2.0.16
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
             description: Upgrade application to 5.0.9
           - kind: changed
             description: Upgraded `common` chart dependency to version 5.3.0
@@ -5258,4 +5286,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-08T21:03:02.39084237Z"
+generated: "2026-12-08T21:03:20.355656438Z"
