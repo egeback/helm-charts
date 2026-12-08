@@ -5256,6 +5256,36 @@ entries:
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
+            description: Update application to 11.26.2
+    apiVersion: v2
+    appVersion: 11.26.2
+    created: "2026-12-08T21:03:53.681538865Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Z-Wave control panel and Z-Wave JS server for Home Assistant
+    digest: d56f4e86c683d32b169ef4b90acb501d68f3bd50d8e5f955490ff2ec2f489014
+    home: https://github.com/egeback/helm-charts/tree/main/charts/zwave-js-ui
+    icon: https://raw.githubusercontent.com/zwave-js/zwave-js-ui/master/public/logo.svg
+    keywords:
+    - zwave
+    - z-wave
+    - zwave-js
+    - home-assistant
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: zwave-js-ui
+    sources:
+    - https://github.com/zwave-js/zwave-js-ui
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.2/zwave-js-ui-1.0.2.tgz
+    version: 1.0.2
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
             description: Update application to 11.26.0
     apiVersion: v2
     appVersion: 11.26.0
@@ -5313,4 +5343,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-08T21:03:37.457015242Z"
+generated: "2026-12-08T21:03:53.681667459Z"
