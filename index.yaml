@@ -3747,6 +3747,34 @@ entries:
   teslamate:
   - annotations:
       artifacthub.io/changes: |2
+          - kind: changed
+            description: Update application to 4.5.0
+    apiVersion: v2
+    appVersion: 4.5.0
+    created: "2026-12-08T21:02:47.614148846Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: "A self-hosted data logger for your Tesla \U0001F698"
+    digest: c42c400c922ff94d1bbb62835ff0c8c7b87d921ae870a8ff70d2335619986888
+    home: https://github.com/egeback/helm-charts/blob/main/charts/teslamate
+    icon: https://raw.githubusercontent.com/teslamate-org/teslamate/master/website/static/img/logo.svg
+    keywords:
+    - teslamate
+    - tesla
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: teslamate
+    sources:
+    - https://github.com/adriankumpf/teslamate
+    - https://github.com/egeback/helm-charts/blob/main/charts/teslamate
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/teslamate-3.0.2/teslamate-3.0.2.tgz
+    version: 3.0.2
+  - annotations:
+      artifacthub.io/changes: |2
           - kind: added
             description: Unit tests (helm-unittest); not part of the packaged chart.
     apiVersion: v2
@@ -5200,4 +5228,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-16T05:48:03.884099231Z"
+generated: "2026-12-08T21:02:47.614438043Z"
