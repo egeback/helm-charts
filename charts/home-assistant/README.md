@@ -1,6 +1,6 @@
 # home-assistant
 
-![Version: 4.1.3](https://img.shields.io/badge/Version-4.1.3-informational?style=flat-square) ![AppVersion: 2026.11.2](https://img.shields.io/badge/AppVersion-2026.11.2-informational?style=flat-square)
+![Version: 4.1.4](https://img.shields.io/badge/Version-4.1.4-informational?style=flat-square) ![AppVersion: 2026.11.2](https://img.shields.io/badge/AppVersion-2026.11.2-informational?style=flat-square)
 
 Home Assistant helm package
 
@@ -51,7 +51,7 @@ Kubernetes: `>=1.16.0-0`
 | mariadb.auth.password | string | `""` | Password for `username`; required unless `existingSecret` is set. Must be URL-safe (it is embedded in RECORDER_DB_URL). |
 | mariadb.auth.rootPassword | string | `""` | Root password; required unless `existingSecret` is set |
 | mariadb.enabled | bool | `false` | Deploy a MariaDB StatefulSet (mutually exclusive with `postgresql.enabled`) |
-| mariadb.image.tag | string | `"12.3.3"` | Keep to a MariaDB LTS series Home Assistant supports (10.11, 11.4, 11.8, 12.3) renovate: datasource=docker depName=mariadb |
+| mariadb.image.tag | string | `"12.3.4"` | Keep to a MariaDB LTS series Home Assistant supports (10.11, 11.4, 11.8, 12.3) renovate: datasource=docker depName=mariadb |
 | mariadb.persistence.storageClass | string | `""` | StorageClass for the data volume ("-" for none, empty for the cluster default) |
 | persistence | object | See values.yaml | Configure persistence settings for the chart under this key. |
 | persistence.config | object | See values.yaml | Home Assistant's /config. While disabled the chart mounts an emptyDir    instead (configuration is lost when the pod is recreated); enable it with    a PVC or `existingClaim` for real use. |
