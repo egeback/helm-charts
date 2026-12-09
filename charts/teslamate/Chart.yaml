@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 4.5.0
 description: "A self-hosted data logger for your Tesla 🚘"
 name: teslamate
-version: 3.0.2
+version: 3.0.3
 keywords:
   - teslamate
   - tesla
@@ -23,4 +23,4 @@ maintainers:
 annotations:
   artifacthub.io/changes: |2
       - kind: changed
-        description: Update application to 4.5.0
+        description: Update image tags or configuration in values.yaml
