@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 11.26.2
 description: Z-Wave control panel and Z-Wave JS server for Home Assistant
 name: zwave-js-ui
-version: 1.0.3
+version: 1.0.4
 kubeVersion: ">=1.16.0-0"
 keywords:
   - zwave
