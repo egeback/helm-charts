@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 2026.11.2
 description: Home Assistant helm package
 name: home-assistant
-version: 4.1.4
+version: 4.1.5
 kubeVersion: ">=1.16.0-0"
 keywords:
   - home-assistant
