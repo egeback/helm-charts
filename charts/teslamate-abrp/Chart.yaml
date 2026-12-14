@@ -1,10 +1,10 @@
 ---
 apiVersion: v2
 # renovate: datasource=docker depName=fetzu/teslamate-abrp
-appVersion: 4.0.2
+appVersion: 4.1.0
 description: Sends TeslaMate data from MQTT to A Better Route Planner (ABRP)
 name: teslamate-abrp
-version: 1.0.1
+version: 1.0.2
 kubeVersion: ">=1.16.0-0"
 keywords:
   - teslamate
@@ -24,4 +24,4 @@ dependencies:
 annotations:
   artifacthub.io/changes: |2
       - kind: changed
-        description: Update image tags or configuration in values.yaml
+        description: Update application to 4.1.0
