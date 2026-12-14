@@ -1,7 +1,7 @@
 ---
 apiVersion: v2
 # renovate: datasource=docker depName=alexxit/go2rtc
-appVersion: 1.9.15
+appVersion: 1.10.0
 description: Camera streaming application (RTSP, WebRTC, HomeKit, MSE) for Home Assistant and Frigate
 name: go2rtc
 version: 1.0.1
