@@ -1,6 +1,6 @@
 # teslamate
 
-![Version: 3.0.3](https://img.shields.io/badge/Version-3.0.3-informational?style=flat-square) ![AppVersion: 4.5.0](https://img.shields.io/badge/AppVersion-4.5.0-informational?style=flat-square)
+![Version: 3.0.4](https://img.shields.io/badge/Version-3.0.4-informational?style=flat-square) ![AppVersion: 4.5.0](https://img.shields.io/badge/AppVersion-4.5.0-informational?style=flat-square)
 
 A self-hosted data logger for your Tesla 🚘
 
@@ -49,7 +49,7 @@ A self-hosted data logger for your Tesla 🚘
 | controllers.main.containers.teslamate-abrp.env.MQTT_USERNAME | string | `"{{ dig \"MQTT_USERNAME\" \"\" .Values.controllers.main.containers.main.env }}"` |  |
 | controllers.main.containers.teslamate-abrp.env.USER_TOKEN | string | `"y0ur-4p1-k3y"` |  |
 | controllers.main.containers.teslamate-abrp.image.repository | string | `"fetzu/teslamate-abrp"` |  |
-| controllers.main.containers.teslamate-abrp.image.tag | string | `"4.0.2"` |  |
+| controllers.main.containers.teslamate-abrp.image.tag | string | `"4.1.0"` |  |
 | controllers.main.containers.teslamateagile.enabled | bool | `false` |  |
 | controllers.main.containers.teslamateagile.env.DATABASE_HOST | string | `"{{ include \"bjw-s.common.lib.chart.names.fullname\" . }}-postgresql"` |  |
 | controllers.main.containers.teslamateagile.env.DATABASE_NAME | string | `"{{ .Values.postgresql.auth.database }}"` |  |
