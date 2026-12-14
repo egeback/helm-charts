@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 4.0.2
 description: Sends TeslaMate data from MQTT to A Better Route Planner (ABRP)
 name: teslamate-abrp
-version: 1.0.1
+version: 1.0.2
 kubeVersion: ">=1.16.0-0"
 keywords:
   - teslamate

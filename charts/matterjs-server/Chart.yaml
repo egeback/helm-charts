@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 1.6.1
 description: Open Home Foundation Matter Server (matter.js) for Home Assistant, the successor of python-matter-server
 name: matterjs-server
-version: 1.0.3
+version: 1.0.4
 kubeVersion: ">=1.16.0-0"
 keywords:
   - matter
