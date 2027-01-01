@@ -5180,6 +5180,36 @@ entries:
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
+            description: Update application to 2.5.14
+    apiVersion: v2
+    appVersion: 2.5.14
+    created: "2027-01-01T20:21:12.214523453Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: A fancy self-hosted monitoring tool for your websites and applications
+    digest: 2c6dbe7a9fc922c46e3893da434959f047ac782795662da483d73078138947c8
+    home: https://github.com/egeback/helm-charts/tree/main/charts/uptime-kuma
+    icon: https://github.com/louislam/uptime-kuma/raw/master/public/icon.svg
+    keywords:
+    - uptime-kuma
+    - status
+    - status-page
+    - monitoring
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: uptime-kuma
+    sources:
+    - https://github.com/louislam/uptime-kuma
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/uptime-kuma-2.0.20/uptime-kuma-2.0.20.tgz
+    version: 2.0.20
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
             description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: 2.5.13
@@ -5846,4 +5876,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2027-01-01T20:17:49.963467493Z"
+generated: "2027-01-01T20:21:12.214746424Z"
