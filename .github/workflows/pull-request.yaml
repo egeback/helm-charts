@@ -87,10 +87,33 @@ jobs:
     if: ${{ needs.detect-changes.outputs.charts == 'true' }}
     runs-on: ubuntu-latest
     steps:
+      # Pushes made with GITHUB_TOKEN do not start workflows, so the commit below
+      # would get no "CI successful" check. A GitHub App token does start them,
+      # and its key does not expire like a PAT. Fork PRs get no secrets and fall
+      # back to GITHUB_TOKEN.
+      - name: Create CI app token
+        id: app-token
+        if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.CI_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CI_APP_PRIVATE_KEY }}
+
+      - name: Resolve CI app commit identity
+        id: app-user
+        if: ${{ steps.app-token.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+        run: |
+          id=$(gh api "/users/${APP_SLUG}%5Bbot%5D" --jq .id)
+          echo "name=${APP_SLUG}[bot]" >> "$GITHUB_OUTPUT"
+          echo "email=${id}+${APP_SLUG}[bot]@users.noreply.github.com" >> "$GITHUB_OUTPUT"
+
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          token: ${{ secrets.RENOVATE_TOKEN || secrets.GITHUB_TOKEN }}
+          token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
           fetch-depth: 0
           ref: ${{ github.head_ref }}
 
@@ -120,12 +143,14 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           file_pattern: 'charts/**'
-          # No [skip ci]: the push uses RENOVATE_TOKEN, so CI runs again on the
+          # No [skip ci]: the push uses the CI app token, so CI runs again on the
           # new head and the required "CI successful" check reports on it.
           # The second run finds nothing to change and makes no commit.
+          # The author is the CI app, listed in gitIgnoredAuthors in
+          # .github/renovate.json, so Renovate keeps rebasing the branch.
           commit_message: "chore: Auto-update chart metadata and docs"
-          commit_user_name: ${{ github.actor }}
-          commit_user_email: ${{ github.actor }}@users.noreply.github.com
+          commit_user_name: ${{ steps.app-user.outputs.name || github.actor }}
+          commit_user_email: ${{ steps.app-user.outputs.email || format('{0}@users.noreply.github.com', github.actor) }}
 
   # Single required status check for branch protection. Jobs skipped because
   # no chart changed count as passed; failed or cancelled ones do not.

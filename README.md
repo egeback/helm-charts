@@ -28,4 +28,4 @@ A complete list of charts and their documentation can be found on [ArtifactHUB](
 
 ### Automation
 
-This repository uses [Renovate](https://www.whitesourcesoftware.com/free-developer-tools/renovate) to automatically keep application versions and dependencies up to date. Every update automatically increments the chart version and generates changelogs.
+This repository uses the [Mend Renovate app](https://github.com/apps/renovate) to automatically keep application versions and dependencies up to date. Every update automatically increments the chart version and generates changelogs.
