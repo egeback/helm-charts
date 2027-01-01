@@ -3,9 +3,13 @@
   "extends": [
     "config:recommended"
   ],
-  "gitAuthor": "egeback <3228822+egeback@users.noreply.github.com>",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "rebaseWhen": "behind-base-branch",
+  "gitIgnoredAuthors": [
+    "376464207+egeback-helm-charts-ci[bot]@users.noreply.github.com"
+  ],
   "customManagers": [
     {
       "customType": "regex",
