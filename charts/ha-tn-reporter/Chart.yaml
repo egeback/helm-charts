@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 1.4.12
 description: Reports Home Assistant temperature sensors to temperatur.nu
 name: ha-tn-reporter
-version: 1.1.1
+version: 1.1.2
 kubeVersion: ">=1.16.0-0"
 keywords:
   - home-assistant
