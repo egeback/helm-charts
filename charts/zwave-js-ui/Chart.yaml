@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 11.26.2
 description: Z-Wave control panel and Z-Wave JS server for Home Assistant
 name: zwave-js-ui
-version: 1.0.6
+version: 1.0.7
 kubeVersion: ">=1.16.0-0"
 keywords:
   - zwave
@@ -26,5 +26,3 @@ annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
-      - kind: changed
-        description: Upgraded `common` chart dependency to version 5.5.2
