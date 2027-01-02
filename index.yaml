@@ -10,6 +10,38 @@ entries:
           url: "https://github.com/egeback/helm-charts/tree/main/charts/adguard-home"
     apiVersion: v2
     appVersion: v0.107.80
+    created: "2027-01-02T09:36:54.712332285Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: DNS proxy as ad-blocker for local network
+    digest: 75e5cd2af6b65f65fd975c5f1056343a6db4a63196ef9cb2cdb914609ca2b3d6
+    home: https://github.com/egeback/helm-charts/blob/main/charts/adguard-home
+    icon: https://avatars3.githubusercontent.com/u/8361145?s=200&v=4?sanitize=true
+    keywords:
+    - adguard-home
+    - adblock
+    - dns
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: adguard-home
+    sources:
+    - https://github.com/AdguardTeam/AdGuardHome
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/adguard-home-2.0.18/adguard-home-2.0.18.tgz
+    version: 2.0.18
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+      artifacthub.io/links: |
+        - name: "source"
+          url: "https://github.com/egeback/helm-charts/tree/main/charts/adguard-home"
+    apiVersion: v2
+    appVersion: v0.107.80
     created: "2027-01-02T09:25:48.026310325Z"
     dependencies:
     - name: common
@@ -492,6 +524,37 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/adguard-home-2.0.2/adguard-home-2.0.2.tgz
     version: 2.0.2
   cert-manager-cpanel-dns-webhook:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: v0.3.0
+    created: "2027-01-02T09:36:54.917309628Z"
+    dependencies:
+    - condition: cert-manager.enabled
+      name: cert-manager
+      repository: https://charts.jetstack.io
+      version: v1.21.3
+    description: Cert-manager webhook plugin to support ACME DNS challenges for CPanel
+      DNS zones
+    digest: 07a4a3165a2d07a03ace65d26cc83e341b874a57dca39373b56254f91b1682e4
+    home: https://github.com/egeback/helm-charts/blob/main/charts/cert-manager-cpanel-dns-webhook
+    icon: https://raw.githubusercontent.com/cert-manager/community/4d35a69437d21b76322157e6284be4cd64e6d2b7/logo/logo-small.png
+    keywords:
+    - cert-manager-webbook
+    - dns
+    - cpanel
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: cert-manager-cpanel-dns-webhook
+    sources:
+    - https://github.com/jamesorlakin/cert-manager-cpanel-dns-webhook
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/cert-manager-cpanel-dns-webhook-1.0.12/cert-manager-cpanel-dns-webhook-1.0.12.tgz
+    version: 1.0.12
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -1054,6 +1117,33 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/cert-manager-webhook-anxdns-1.0.1/cert-manager-webhook-anxdns-1.0.1.tgz
     version: 1.0.1
   esphome:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 2026.12.3
+    created: "2027-01-02T09:36:55.093125173Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: ESP Home helm package
+    digest: f23092da93d7b2ce66b05d3e7de6fd9167fd369fe85e0748a38786a137fe359d
+    home: https://github.com/egeback/helm-charts/tree/main/charts/esphome
+    icon: https://esphome.io/_images/logo.svg
+    keywords:
+    - ESPHOME
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.com
+      name: egeback
+    name: esphome
+    sources:
+    - https://github.com/esphome
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/esphome-2.0.32/esphome-2.0.32.tgz
+    version: 2.0.32
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -1773,6 +1863,38 @@ entries:
             description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: 1.11.0
+    created: "2027-01-02T09:36:55.294685037Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Camera streaming application (RTSP, WebRTC, HomeKit, MSE) for Home
+      Assistant and Frigate
+    digest: 67a9f1951f3653b9ca30d914e1d3ac2e9fceba61588ad0d156c6975dff10166b
+    home: https://github.com/egeback/helm-charts/tree/main/charts/go2rtc
+    icon: https://raw.githubusercontent.com/AlexxIT/go2rtc/master/website/images/logo.png
+    keywords:
+    - go2rtc
+    - camera
+    - webrtc
+    - rtsp
+    - home-assistant
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: go2rtc
+    sources:
+    - https://github.com/AlexxIT/go2rtc
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/go2rtc-1.0.4/go2rtc-1.0.4.tgz
+    version: 1.0.4
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 1.11.0
     created: "2027-01-02T09:25:48.656263746Z"
     dependencies:
     - name: common
@@ -1902,6 +2024,35 @@ entries:
             description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: 1.4.12
+    created: "2027-01-02T09:36:55.486791559Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Reports Home Assistant temperature sensors to temperatur.nu
+    digest: 188d957e9a4e4e8f540f9398b594dbf195206e942fb0dc2bb67ec33438b81ee1
+    home: https://github.com/egeback/helm-charts/tree/main/charts/ha-tn-reporter
+    icon: https://brands.home-assistant.io/homeassistant/icon.png
+    keywords:
+    - home-assistant
+    - temperatur.nu
+    - temperature
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: ha-tn-reporter
+    sources:
+    - https://github.com/egeback/ha-to-tn-reporter
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/ha-tn-reporter-1.1.3/ha-tn-reporter-1.1.3.tgz
+    version: 1.1.3
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 1.4.12
     created: "2027-01-02T09:25:48.83928305Z"
     dependencies:
     - name: common
@@ -2015,6 +2166,35 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/ha-tn-reporter-1.0.0/ha-tn-reporter-1.0.0.tgz
     version: 1.0.0
   heimdall:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 2.6.3
+    created: "2027-01-02T09:36:55.67627113Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: An Application dashboard and launcher
+    digest: e0d4afb0ea3ed8dccd1bd89cb6b8a967d375b2c25bf9328b03c980b27d94a43a
+    home: https://github.com/egeback/helm-charts/tree/main/charts/heimdall
+    icon: https://i.imgur.com/mM4tcO5.png
+    keywords:
+    - heimdall
+    - dashboard
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: heimdall
+    sources:
+    - https://hub.docker.com/r/linuxserver/heimdall/
+    - https://github.com/linuxserver/heimdall
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/heimdall-2.0.8/heimdall-2.0.8.tgz
+    version: 2.0.8
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -2194,6 +2374,33 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/heimdall-2.0.2/heimdall-2.0.2.tgz
     version: 2.0.2
   home-assistant:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 2026.11.2
+    created: "2027-01-02T09:36:55.871034404Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Home Assistant helm package
+    digest: 2dac59d3e966b34db3efeb94621ae18608507112e3d9b462e441cdfde977ba39
+    home: https://github.com/egeback/helm-charts/tree/main/charts/home-assistant
+    icon: https://brands.home-assistant.io/homeassistant/icon.png
+    keywords:
+    - home-assistant
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: home-assistant
+    sources:
+    - https://github.com/home-assistant/home-assistant-docker
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/home-assistant-4.1.7/home-assistant-4.1.7.tgz
+    version: 4.1.7
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -3814,6 +4021,37 @@ entries:
             description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: 1.6.2
+    created: "2027-01-02T09:36:56.090175292Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Open Home Foundation Matter Server (matter.js) for Home Assistant,
+      the successor of python-matter-server
+    digest: ffd02f9efeb7661dcb25d332f3758bd5a9b06cf59cf7a0735e3114b48ed5f0e0
+    home: https://github.com/egeback/helm-charts/tree/main/charts/matterjs-server
+    icon: https://raw.githubusercontent.com/matter-js/matterjs-server/main/docs/matter_logo.svg
+    keywords:
+    - matter
+    - thread
+    - home-assistant
+    - matter-server
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: matterjs-server
+    sources:
+    - https://github.com/matter-js/matterjs-server
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/matterjs-server-1.0.6/matterjs-server-1.0.6.tgz
+    version: 1.0.6
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 1.6.2
     created: "2027-01-02T09:25:49.342044461Z"
     dependencies:
     - name: common
@@ -3995,6 +4233,34 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/matterjs-server-1.0.0/matterjs-server-1.0.0.tgz
     version: 1.0.0
   node-red:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 5.0.12
+    created: "2027-01-02T09:36:56.307902023Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Node-RED is low-code programming for event-driven applications
+    digest: b5c29f4f61ea223594313a5e86438ee9a4d40dfd726f739713c0808c71dd174c
+    home: https://github.com/k8s-at-home/charts/tree/master/charts/stable/node-red
+    icon: https://nodered.org/about/resources/media/node-red-icon-2.png
+    keywords:
+    - node-red
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: node-red
+    sources:
+    - https://github.com/node-red/node-red-docker
+    - https://github.com/egeback/charts/tree/master/charts/node-red
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/node-red-2.0.20/node-red-2.0.20.tgz
+    version: 2.0.20
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -4508,6 +4774,34 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/node-red-2.0.2/node-red-2.0.2.tgz
     version: 2.0.2
   teslamate:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 4.6.0
+    created: "2027-01-02T09:36:56.515923783Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: "A self-hosted data logger for your Tesla \U0001F698"
+    digest: 8d391968691715d845524fdce8c1fe16c90b2d9856596d299ed3309585e833cd
+    home: https://github.com/egeback/helm-charts/blob/main/charts/teslamate
+    icon: https://raw.githubusercontent.com/teslamate-org/teslamate/master/website/static/img/logo.svg
+    keywords:
+    - teslamate
+    - tesla
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: teslamate
+    sources:
+    - https://github.com/adriankumpf/teslamate
+    - https://github.com/egeback/helm-charts/blob/main/charts/teslamate
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/teslamate-3.0.6/teslamate-3.0.6.tgz
+    version: 3.0.6
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -5343,6 +5637,35 @@ entries:
             description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: 4.0.2
+    created: "2027-01-02T09:36:56.734831692Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Sends TeslaMate data from MQTT to A Better Route Planner (ABRP)
+    digest: f4575a0e17602f1fd824fc3cc71f1792e4613ba8e83d9a0f61bff8ebcac05a3e
+    home: https://github.com/egeback/helm-charts/tree/main/charts/teslamate-abrp
+    icon: https://raw.githubusercontent.com/teslamate-org/teslamate/master/website/static/img/logo.svg
+    keywords:
+    - teslamate
+    - abrp
+    - tesla
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: teslamate-abrp
+    sources:
+    - https://github.com/fetzu/teslamate-abrp
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/teslamate-abrp-1.0.3/teslamate-abrp-1.0.3.tgz
+    version: 1.0.3
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 4.0.2
     created: "2027-01-02T09:25:49.954738641Z"
     dependencies:
     - name: common
@@ -5425,6 +5748,34 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/teslamate-abrp-1.0.0/teslamate-abrp-1.0.0.tgz
     version: 1.0.0
   unifi:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: v10.0.162
+    created: "2027-01-02T09:36:56.905255354Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Ubiquiti Network's Unifi Controller
+    digest: db277706cce81c76f82a86bbbe03cf5ee56164bba6a099ea897bd2cb254d7ba7
+    home: https://github.com/egeback/charts/tree/master/charts/stable/unifi
+    icon: https://prd-www-cdn.ubnt.com/static/favicon-152.png
+    keywords:
+    - ubiquiti
+    - unifi
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: unifi
+    sources:
+    - https://github.com/jacobalberty/unifi-docker
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/unifi-2.1.10/unifi-2.1.10.tgz
+    version: 2.1.10
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -5670,6 +6021,36 @@ entries:
     - https://github.com/egeback/helm-charts/releases/download/unifi-2.1.2/unifi-2.1.2.tgz
     version: 2.1.2
   uptime-kuma:
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 2.5.14
+    created: "2027-01-02T09:36:57.09622863Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: A fancy self-hosted monitoring tool for your websites and applications
+    digest: 38de868015ce38fa40b0c3ad4a9b7011f20f7e85398c28eb95d4cbc89ca549c1
+    home: https://github.com/egeback/helm-charts/tree/main/charts/uptime-kuma
+    icon: https://github.com/louislam/uptime-kuma/raw/master/public/icon.svg
+    keywords:
+    - uptime-kuma
+    - status
+    - status-page
+    - monitoring
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: uptime-kuma
+    sources:
+    - https://github.com/louislam/uptime-kuma
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/uptime-kuma-2.0.22/uptime-kuma-2.0.22.tgz
+    version: 2.0.22
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
@@ -6285,6 +6666,36 @@ entries:
             description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: 11.26.2
+    created: "2027-01-02T09:36:57.281209152Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: Z-Wave control panel and Z-Wave JS server for Home Assistant
+    digest: 014a2df9be73ea22f96f130cfb627b71cca33a48d089a23e2713d3f240397ea4
+    home: https://github.com/egeback/helm-charts/tree/main/charts/zwave-js-ui
+    icon: https://raw.githubusercontent.com/zwave-js/zwave-js-ui/master/public/logo.svg
+    keywords:
+    - zwave
+    - z-wave
+    - zwave-js
+    - home-assistant
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: zwave-js-ui
+    sources:
+    - https://github.com/zwave-js/zwave-js-ui
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.5/zwave-js-ui-1.0.5.tgz
+    version: 1.0.5
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 11.26.2
     created: "2027-01-02T09:25:50.511164717Z"
     dependencies:
     - name: common
@@ -6429,4 +6840,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2027-01-02T09:25:50.511917643Z"
+generated: "2027-01-02T09:36:57.281903102Z"
