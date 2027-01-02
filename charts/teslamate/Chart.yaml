@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 4.6.0
 description: "A self-hosted data logger for your Tesla 🚘"
 name: teslamate
-version: 3.0.7
+version: 3.0.8
 keywords:
   - teslamate
   - tesla
@@ -16,7 +16,7 @@ sources:
 dependencies:
   - name: common
     repository: https://bjw-s-labs.github.io/helm-charts
-    version: 5.3.0
+    version: 5.5.2
 maintainers:
   - name: egeback
     email: marky@egeback.se
@@ -24,3 +24,5 @@ annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
+      - kind: changed
+        description: Upgraded `common` chart dependency to version 5.5.2

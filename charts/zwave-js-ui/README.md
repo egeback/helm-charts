@@ -1,6 +1,6 @@
 # zwave-js-ui
 
-![Version: 1.0.5](https://img.shields.io/badge/Version-1.0.5-informational?style=flat-square) ![AppVersion: 11.26.2](https://img.shields.io/badge/AppVersion-11.26.2-informational?style=flat-square)
+![Version: 1.0.6](https://img.shields.io/badge/Version-1.0.6-informational?style=flat-square) ![AppVersion: 11.26.2](https://img.shields.io/badge/AppVersion-11.26.2-informational?style=flat-square)
 
 Z-Wave control panel and Z-Wave JS server for Home Assistant
 
@@ -22,7 +22,7 @@ Kubernetes: `>=1.16.0-0`
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://bjw-s-labs.github.io/helm-charts | common | 5.3.0 |
+| https://bjw-s-labs.github.io/helm-charts | common | 5.5.2 |
 
 ## Values
 

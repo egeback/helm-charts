@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 11.26.2
 description: Z-Wave control panel and Z-Wave JS server for Home Assistant
 name: zwave-js-ui
-version: 1.0.5
+version: 1.0.6
 kubeVersion: ">=1.16.0-0"
 keywords:
   - zwave
@@ -21,8 +21,10 @@ maintainers:
 dependencies:
   - name: common
     repository: https://bjw-s-labs.github.io/helm-charts
-    version: 5.3.0
+    version: 5.5.2
 annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
+      - kind: changed
+        description: Upgraded `common` chart dependency to version 5.5.2

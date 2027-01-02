@@ -1,6 +1,6 @@
 # node-red
 
-![Version: 2.0.20](https://img.shields.io/badge/Version-2.0.20-informational?style=flat-square) ![AppVersion: 5.0.12](https://img.shields.io/badge/AppVersion-5.0.12-informational?style=flat-square)
+![Version: 2.0.21](https://img.shields.io/badge/Version-2.0.21-informational?style=flat-square) ![AppVersion: 5.0.12](https://img.shields.io/badge/AppVersion-5.0.12-informational?style=flat-square)
 
 Node-RED is low-code programming for event-driven applications
 
@@ -23,7 +23,7 @@ Kubernetes: `>=1.16.0-0`
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://bjw-s-labs.github.io/helm-charts | common | 5.3.0 |
+| https://bjw-s-labs.github.io/helm-charts | common | 5.5.2 |
 
 ## Values
 

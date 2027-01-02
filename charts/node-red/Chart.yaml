@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 5.0.12
 description: Node-RED is low-code programming for event-driven applications
 name: node-red
-version: 2.0.20
+version: 2.0.21
 kubeVersion: ">=1.16.0-0"
 keywords:
   - node-red
@@ -19,8 +19,10 @@ maintainers:
 dependencies:
   - name: common
     repository: https://bjw-s-labs.github.io/helm-charts
-    version: 5.3.0
+    version: 5.5.2
 annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
+      - kind: changed
+        description: Upgraded `common` chart dependency to version 5.5.2

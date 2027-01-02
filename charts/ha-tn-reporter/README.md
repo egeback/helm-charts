@@ -1,6 +1,6 @@
 # ha-tn-reporter
 
-![Version: 1.1.3](https://img.shields.io/badge/Version-1.1.3-informational?style=flat-square) ![AppVersion: 1.4.12](https://img.shields.io/badge/AppVersion-1.4.12-informational?style=flat-square)
+![Version: 1.1.4](https://img.shields.io/badge/Version-1.1.4-informational?style=flat-square) ![AppVersion: 1.4.12](https://img.shields.io/badge/AppVersion-1.4.12-informational?style=flat-square)
 
 Reports Home Assistant temperature sensors to temperatur.nu
 
@@ -22,7 +22,7 @@ Kubernetes: `>=1.16.0-0`
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://bjw-s-labs.github.io/helm-charts | common | 5.3.0 |
+| https://bjw-s-labs.github.io/helm-charts | common | 5.5.2 |
 
 ## Values
 
