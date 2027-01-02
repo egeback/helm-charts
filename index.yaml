@@ -994,6 +994,33 @@ entries:
   - annotations:
       artifacthub.io/changes: |2
           - kind: changed
+            description: Update application to 2026.12.3
+    apiVersion: v2
+    appVersion: 2026.12.3
+    created: "2027-01-02T08:50:02.450550574Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.3.0
+    description: ESP Home helm package
+    digest: 06db842e1bc1888efd3965247a04da29fcba05e4afb8ef5b85446854c506c703
+    home: https://github.com/egeback/helm-charts/tree/main/charts/esphome
+    icon: https://esphome.io/_images/logo.svg
+    keywords:
+    - ESPHOME
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.com
+      name: egeback
+    name: esphome
+    sources:
+    - https://github.com/esphome
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/esphome-2.0.30/esphome-2.0.30.tgz
+    version: 2.0.30
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
             description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: 2026.10.2
@@ -5963,4 +5990,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2027-01-02T08:49:42.167698401Z"
+generated: "2027-01-02T08:50:02.45097131Z"
