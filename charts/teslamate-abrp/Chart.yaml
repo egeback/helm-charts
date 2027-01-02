@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 4.1.0
 description: Sends TeslaMate data from MQTT to A Better Route Planner (ABRP)
 name: teslamate-abrp
-version: 1.0.5
+version: 1.0.6
 kubeVersion: ">=1.16.0-0"
 keywords:
   - teslamate
@@ -25,5 +25,3 @@ annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
-      - kind: changed
-        description: Upgraded `common` chart dependency to version 5.5.2
