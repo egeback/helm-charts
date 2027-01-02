@@ -562,6 +562,39 @@ entries:
       artifacthub.io/changes: |2
           - kind: changed
             description: Update image tags or configuration in values.yaml
+          - kind: changed
+            description: Upgraded `cert-manager` chart dependency to version v1.22.0
+    apiVersion: v2
+    appVersion: v0.3.0
+    created: "2027-01-02T14:51:36.5879732Z"
+    dependencies:
+    - condition: cert-manager.enabled
+      name: cert-manager
+      repository: https://charts.jetstack.io
+      version: v1.22.0
+    description: Cert-manager webhook plugin to support ACME DNS challenges for CPanel
+      DNS zones
+    digest: 3f858b631120776a958b51a2b0933d1f5759ee69d1be263e34516c5a36515696
+    home: https://github.com/egeback/helm-charts/blob/main/charts/cert-manager-cpanel-dns-webhook
+    icon: https://raw.githubusercontent.com/cert-manager/community/4d35a69437d21b76322157e6284be4cd64e6d2b7/logo/logo-small.png
+    keywords:
+    - cert-manager-webbook
+    - dns
+    - cpanel
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: cert-manager-cpanel-dns-webhook
+    sources:
+    - https://github.com/jamesorlakin/cert-manager-cpanel-dns-webhook
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/cert-manager-cpanel-dns-webhook-1.0.13/cert-manager-cpanel-dns-webhook-1.0.13.tgz
+    version: 1.0.13
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
     apiVersion: v2
     appVersion: v0.3.0
     created: "2027-01-02T09:36:54.917309628Z"
@@ -7330,4 +7363,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2027-01-02T14:51:22.929602369Z"
+generated: "2027-01-02T14:51:36.588422721Z"
