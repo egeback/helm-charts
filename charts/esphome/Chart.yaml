@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 2026.12.3
 description: ESP Home helm package
 name: esphome
-version: 2.0.32
+version: 2.0.33
 kubeVersion: ">=1.16.0-0"
 keywords:
   - ESPHOME
@@ -23,3 +23,5 @@ annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
+      - kind: changed
+        description: Upgraded `common` chart dependency to version 5.5.2

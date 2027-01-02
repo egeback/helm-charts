@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 2.5.14
 description: A fancy self-hosted monitoring tool for your websites and applications
 name: uptime-kuma
-version: 2.0.22
+version: 2.0.23
 kubeVersion: ">=1.16.0-0"
 keywords:
   - uptime-kuma
@@ -26,3 +26,5 @@ annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
+      - kind: changed
+        description: Upgraded `common` chart dependency to version 5.5.2

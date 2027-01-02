@@ -1,6 +1,6 @@
 # home-assistant
 
-![Version: 4.1.8](https://img.shields.io/badge/Version-4.1.8-informational?style=flat-square) ![AppVersion: 2026.12.4](https://img.shields.io/badge/AppVersion-2026.12.4-informational?style=flat-square)
+![Version: 4.1.9](https://img.shields.io/badge/Version-4.1.9-informational?style=flat-square) ![AppVersion: 2026.12.4](https://img.shields.io/badge/AppVersion-2026.12.4-informational?style=flat-square)
 
 Home Assistant helm package
 
@@ -22,7 +22,7 @@ Kubernetes: `>=1.16.0-0`
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://bjw-s-labs.github.io/helm-charts | common | 5.3.0 |
+| https://bjw-s-labs.github.io/helm-charts | common | 5.5.2 |
 
 ## Values
 

@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: v10.0.162
 description: Ubiquiti Network's Unifi Controller
 name: unifi
-version: 2.1.10
+version: 2.1.11
 kubeVersion: ">=1.16.0-0"
 keywords:
   - ubiquiti
@@ -24,3 +24,5 @@ annotations:
   artifacthub.io/changes: |2
       - kind: changed
         description: Update image tags or configuration in values.yaml
+      - kind: changed
+        description: Upgraded `common` chart dependency to version 5.5.2
