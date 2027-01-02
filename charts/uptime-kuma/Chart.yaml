@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 2.5.14
 description: A fancy self-hosted monitoring tool for your websites and applications
 name: uptime-kuma
-version: 2.0.21
+version: 2.0.22
 kubeVersion: ">=1.16.0-0"
 keywords:
   - uptime-kuma
