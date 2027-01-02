@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 4.6.0
 description: "A self-hosted data logger for your Tesla 🚘"
 name: teslamate
-version: 3.0.10
+version: 3.0.11
 keywords:
   - teslamate
   - tesla

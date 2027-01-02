@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 1.11.0
 description: Camera streaming application (RTSP, WebRTC, HomeKit, MSE) for Home Assistant and Frigate
 name: go2rtc
-version: 1.0.6
+version: 1.0.7
 kubeVersion: ">=1.16.0-0"
 keywords:
   - go2rtc
