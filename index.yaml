@@ -2570,6 +2570,33 @@ entries:
       artifacthub.io/changes: |2
           - kind: changed
             description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 2026.12.4
+    created: "2027-01-02T15:02:23.642540156Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: Home Assistant helm package
+    digest: db198056de70c722fdddb3428d8e4c33ac2989d2b5f1e5bc32271bcfad17536f
+    home: https://github.com/egeback/helm-charts/tree/main/charts/home-assistant
+    icon: https://brands.home-assistant.io/homeassistant/icon.png
+    keywords:
+    - home-assistant
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: home-assistant
+    sources:
+    - https://github.com/home-assistant/home-assistant-docker
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/home-assistant-4.1.10/home-assistant-4.1.10.tgz
+    version: 4.1.10
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
           - kind: changed
             description: Upgraded `common` chart dependency to version 5.5.2
     apiVersion: v2
@@ -5089,6 +5116,34 @@ entries:
       artifacthub.io/changes: |2
           - kind: changed
             description: Update image tags or configuration in values.yaml
+    apiVersion: v2
+    appVersion: 4.6.0
+    created: "2027-01-02T15:02:23.843699253Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: "A self-hosted data logger for your Tesla \U0001F698"
+    digest: 8fbd514b8642612918be34ec71f7bf27957a45b76c7de3d50ed895b1fcf58add
+    home: https://github.com/egeback/helm-charts/blob/main/charts/teslamate
+    icon: https://raw.githubusercontent.com/teslamate-org/teslamate/master/website/static/img/logo.svg
+    keywords:
+    - teslamate
+    - tesla
+    maintainers:
+    - email: marky@egeback.se
+      name: egeback
+    name: teslamate
+    sources:
+    - https://github.com/adriankumpf/teslamate
+    - https://github.com/egeback/helm-charts/blob/main/charts/teslamate
+    urls:
+    - https://github.com/egeback/helm-charts/releases/download/teslamate-3.0.9/teslamate-3.0.9.tgz
+    version: 3.0.9
+  - annotations:
+      artifacthub.io/changes: |2
+          - kind: changed
+            description: Update image tags or configuration in values.yaml
           - kind: changed
             description: Upgraded `common` chart dependency to version 5.5.2
     apiVersion: v2
@@ -7363,4 +7418,4 @@ entries:
     urls:
     - https://github.com/egeback/helm-charts/releases/download/zwave-js-ui-1.0.0/zwave-js-ui-1.0.0.tgz
     version: 1.0.0
-generated: "2027-01-02T14:51:36.588422721Z"
+generated: "2027-01-02T15:02:23.844787524Z"
