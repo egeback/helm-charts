@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 2026.12.3
 description: ESP Home helm package
 name: esphome
-version: 2.0.35
+version: 2.0.36
 kubeVersion: ">=1.16.0-0"
 keywords:
   - ESPHOME
